@@ -347,7 +347,7 @@ textarea{
 
 .mensaje-exito h2{
   font-size: 26px;
-  color: #00c853;
+  color: #002b5c;
   margin-top: 15px;
 }
 
@@ -359,7 +359,7 @@ textarea{
 .checkmark{
   width:70px;
   height:70px;
-  stroke:#00c853;
+  stroke:#002b5c;
   stroke-width:3;
 }
 
@@ -680,4 +680,5 @@ select option:hover{
   margin-top:10px;
   font-size:20px;
   font-weight:600;
+
 }
