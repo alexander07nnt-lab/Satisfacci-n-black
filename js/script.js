@@ -339,8 +339,12 @@
         opcionesDiv.innerHTML = `
           <select id="programaSelect">
             <option value="">Seleccione Diplomado</option>
+            <option value="EST-DENT">Estética Dental</option>
+            <option value="IMPL-OR">Implantología Oral</option>
             <option value="ORTO">Ortodoncia</option>
-            <option value="ENDO">Endodoncia</option>
+            <option value="REH-OR-EST">Rehabilitación Oral Estético Funcional</option>
+            <option value="ENDO-ROT">Endodoncia con sistemas rotacionales</option>
+            <option value="CIR-OR-GEN">Cirugía Oral para el Odontólogo General</option>
             
           </select>
         `;
@@ -350,9 +354,12 @@
         opcionesDiv.innerHTML = `
           <select id="programaSelect">
             <option value="">Seleccione Especialidad</option>
-            <option value="ROEF">Roef</option>
-            <option value="IMPL">Implantología</option>
-            <option value="ESTA">Estalmotología</option>
+            <option value="EST-DENT">Estética Dental</option>
+            <option value="IMPL-OR">Implantología Oral</option>
+            <option value="ORTO-OM">Ortodoncia y Ortopedia Maxilar</option>
+            <option value="REH-OR">Rehabilitación Oral</option>
+            <option value="ENDO-CAR">Endodoncia y Cariología</option>
+            <option value="ODPED">Odontopediatría</option>
           </select>
         `;
       }
@@ -406,5 +413,6 @@
 
     loadQuestion();
   };
+
 
   }
